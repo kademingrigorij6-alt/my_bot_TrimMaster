@@ -36,7 +36,7 @@ def load_settings() -> Settings:
     bot_token = os.getenv("BOT_TOKEN", "").strip()
     provider_token = os.getenv("PROVIDER_TOKEN", "").strip() or None
     channel_id_raw = os.getenv("CHANNEL_ID", "").strip()
-    price_raw = os.getenv("COURSE_PRICE_KOPECKS", "199000").strip()
+    price_raw = os.getenv("COURSE_PRICE_KOPECKS", "59000").strip()
     receipt_email = os.getenv("RECEIPT_EMAIL", "").strip() or None
     demo_mode = _env_bool("DEMO_MODE")
     proxy_url = os.getenv("PROXY_URL", "").strip() or None
